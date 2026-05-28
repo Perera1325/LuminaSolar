@@ -99,9 +99,9 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           <div className="flex-1" />
           
           <div className="flex items-center gap-4">
-            <button className="p-2 text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200 transition-colors">
+            <Link to="/settings" className="p-2 text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200 transition-colors">
               <Settings className="h-5 w-5" />
-            </button>
+            </Link>
             <div className="h-8 w-px bg-gray-300 dark:bg-dark-600" />
             <UserButton afterSignOutUrl="/" />
           </div>

@@ -5,6 +5,7 @@ import { store } from './store';
 import Layout from './components/layout/Layout';
 import DashboardPage from './pages/dashboard/DashboardPage';
 import BillingPage from './pages/billing/BillingPage';
+import SettingsPage from './pages/settings/SettingsPage';
 
 const clerkPubKey = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY || "pk_test_placeholder";
 
@@ -25,6 +26,7 @@ function App() {
                         <Route path="/" element={<Navigate to="/dashboard" replace />} />
                         <Route path="/dashboard" element={<DashboardPage />} />
                         <Route path="/billing" element={<BillingPage />} />
+                        <Route path="/settings" element={<SettingsPage />} />
                       </Routes>
                     </Layout>
                   </SignedIn>
